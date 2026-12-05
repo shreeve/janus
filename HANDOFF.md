@@ -4,7 +4,7 @@ Read this first, then the documents it points to. It says what Janus
 is, how work moves through this repository, what a newcomer trips on,
 and where the current state of each area is recorded. It states
 present facts; `git log` holds the history. State snapshot taken
-2026-09-29 at tag `v1.19.0`; anything dated below is verified as of then.
+2026-12-05 at tag `v1.20.0`; anything dated below is verified as of then.
 
 ## Reading order
 
@@ -254,12 +254,13 @@ certificate for them, and mdns announces nothing.
 
 ## State of the tree
 
-Verified 2026-09-29:
+Verified 2026-12-05:
 
-- **Release.** `v1.19.0` (2026-09-29) is the latest tag and sits on
-  main's head. `go test ./...` passes on this machine (module,
-  `cmd/janus`, `internal/strictjson`). No open pull requests.
-- **Pins.** README's `go install …@v1.19.0` and `bash -s v1.19.0` lines and
+- **Release.** `v1.20.0` (2026-12-05) is the latest tag and sits on
+  main's head. `go test -race ./...` passes on this machine (module,
+  `cmd/janus`, `internal/strictjson`). Open pull requests are
+  Dependabot bumps; quic-go 0.66 fails the checks and is held.
+- **Pins.** README's `go install …@v1.20.0` and `bash -s v1.20.0` lines and
   `install.sh`'s header example name the latest tag; a release branch
   bumps all three with the changelog entry. `install.sh` itself
   resolves the latest release at run time.

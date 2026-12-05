@@ -4,7 +4,7 @@ Janus release tags use `vX.Y.Z`. Entries are ordered by tag date, newest
 first. Versions that were prepared but never tagged (1.6.5, 1.7.1) have no
 entry; their changes ship in the next tag.
 
-## Unreleased
+## 1.20.0 — 2026-12-05
 
 A hardening round. What an upgrading operator notices first:
 
