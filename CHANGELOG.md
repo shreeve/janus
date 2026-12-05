@@ -72,6 +72,12 @@ A hardening round. What an upgrading operator notices first:
 - **Caddy 2.11.9**, quic-go 0.63 (the newest Caddy and webtransport-go
   build with), current webtransport-go and `x/` modules, built with Go
   1.27.4, with brotli 1.3.0 and compress 1.20.4; `govulncheck` gates every pull request.
+- **Post-quantum key exchange choices:** the stock `tls { curves … }`
+  directive also accepts `secp256r1mlkem768` and `secp384r1mlkem1024`,
+  the hybrids Go implements and Caddy does not yet name. Defaults are
+  unchanged (`x25519mlkem768`, `x25519`, `secp256r1`); a site that wants
+  hybrids first and no classical P-256 or X25519 names them:
+  `curves x25519mlkem768 secp384r1mlkem1024 secp256r1mlkem768 secp384r1`.
 
 Also: `X-Forwarded-For` honors `trusted_proxies`; Janus refusals are
 `no-store`; strict JSON refuses keys repeated in any case; a live control
