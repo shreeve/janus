@@ -6,7 +6,7 @@
 #
 # Pin a version by passing a tag (with or without the leading v):
 #
-#   curl -fsSL .../install.sh | bash -s v1.19.0
+#   curl -fsSL .../install.sh | bash -s v1.20.0
 #
 # Downloads the release archive for this platform, verifies its sha256
 # against the published checksums (and, when the GitHub CLI is installed,
