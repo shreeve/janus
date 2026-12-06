@@ -13,8 +13,8 @@ require (
 	github.com/dustin/go-humanize v1.1.0
 	github.com/gorilla/websocket v1.5.4-0.20240701034025-d67f41855da4
 	github.com/klauspost/compress v1.20.5
-	github.com/quic-go/quic-go v0.63.0
-	github.com/quic-go/webtransport-go v0.13.0
+	github.com/quic-go/quic-go v0.66.0
+	github.com/quic-go/webtransport-go v0.14.0
 	github.com/spf13/cobra v1.10.2
 	go.uber.org/zap v1.28.0
 	golang.org/x/crypto v0.59.0
